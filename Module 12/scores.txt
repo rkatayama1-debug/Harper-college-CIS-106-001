@@ -1,0 +1,10 @@
+Smith,85
+Jones,92
+Brown,78
+Davis,88
+Wilson,95
+Miller,81
+Taylor,90
+Anderson,76
+Thomas,84
+Jackson,89
